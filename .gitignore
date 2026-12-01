@@ -1,4 +1,6 @@
-.venv/ then __pycache__/
-*.pyc then .pytest_cache/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
 .vscode/
-*.db.
+*.db
